@@ -3,9 +3,9 @@
 </template>
 
 <script>
-import ObtenerToken from "../components/ObtenerToken.vue";
 
 export default {
+  name: "ObtenerTokenView",
   components: {
     ObtenerToken,
   },

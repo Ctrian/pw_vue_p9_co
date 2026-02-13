@@ -1,63 +1,65 @@
 <template>
-  <div><form @submit.prevent="">
-<label for="">Token</label>
-<input type="text" v-model="token">
+  <div>
+    <form @submit.prevent="">
+      <label for="">Token</label>
+      <input type="text" v-model="token" />
 
-<label for="">Marca</label>
-<input type="text" v-model="marca">
+      <label for="">Marca</label>
+      <input type="text" v-model="marca" />
 
-<label for="">Modelo</label>
-<input type="text" v-model="modelo">
+      <label for="">Modelo</label>
+      <input type="text" v-model="modelo" />
 
-<label for="">Chasis</label>
-<input type="text" v-model="chasis">
+      <label for="">Chasis</label>
+      <input type="text" v-model="chasis" />
 
-<label for="">Fecha Fabricacion</label>
-<input type="date" v-model="fecha_fabricacion">
+      <label for="">Fecha Fabricacion</label>
+      <input type="date" v-model="fecha_fabricacion" />
 
-<label for="">Fecha Matricula</label>
-<input type="date" v-model="fecha_matricula">
+      <label for="">Fecha Matricula</label>
+      <input type="date" v-model="fecha_matricula" />
 
-<button type="submit">Guardar</button>
-  </form></div>
-
+      <button type="submit">Guardar</button>
+    </form>
+  </div>
 
   <div>
-<table>
-    <thead>
+    <table>
+      <thead>
         <tr>
-            <th>ID</th>
-            <th>Marca</th>
-            <th>Chasis</th>
-            <th>Fecha Fabricacion</th>
-            <th>Accion</th>
+          <th>ID</th>
+          <th>Marca</th>
+          <th>Chasis</th>
+          <th>Fecha Fabricacion</th>
+          <th>Accion</th>
         </tr>
-    </thead>
-    <tbody>
+      </thead>
+      <tbody>
         <tr v-for="vehiculo in vehiculos" :key="vehiculo.id"></tr>
-        <td>{{ vehiculo.id }}</td>
+        <!-- <td>{{ vehiculo.id }}</td>
         <td>{{ vehiculo.marca }}</td>
         <td>{{ vehiculo.chasis }}</td>
-        <td>{{ vehiculo.fechaFabricacion }}</td>
-    </tbody>
-</table>
+        <td>{{ vehiculo.fechaFabricacion }}</td> -->
+      </tbody>
+    </table>
   </div>
 </template>
 
 <script>
 export default {
-data() {
+  name: "VehiculoView",
+  data() {
     return {
-        vehiculos:[],
-        token: '',
-        marca: '',
-        modelo: '',
-        chasis: '',
-        fecha_fabricacion: '',
-        fecha_matricula: '',
-    }
-}
-}
+      vehiculos: [],
+      token: "",
+      marca: "",
+      modelo: "",
+      chasis: "",
+      fecha_fabricacion: "",
+      fecha_matricula: "",
+    };
+  },
+};
 </script>
 
 <style>
@@ -101,9 +103,10 @@ table {
   margin: 30px auto;
   border-collapse: collapse;
   background: #fff;
-  box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
 }
-th, td {
+th,
+td {
   border: 1px solid #ddd;
   padding: 8px 12px;
   text-align: left;

@@ -23,7 +23,7 @@ const routes = [
   {
     path: '/vehiculo',
     name: 'vehiculo',
-    component: () => import('../views/ObtenerTokenView.vue')
+    component: () => import('../views/VehiculoView.vue')
   },
 
 ]
